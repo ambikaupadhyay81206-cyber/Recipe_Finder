@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Finder</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+    <header>
+        <h1>Recipe Finder</h1>
+    </header>
+
+    <div class="recipeFinderContainer">
+        <form class="searchBar">
+            <input type="text" id="recipeName" placeholder="What are you craving today?">
+            <button class="searchBtn" type="submit">
+                <img src="searchImage_20.png" alt="Search" id="searchImg">
+            </button>
+        </form>
+
+        <div class="messageArea" id="messageArea">
+            <p></p>
+        </div>
+
+        <div class="randomRecipe">
+            <h2>Can't decide what to make?</h2>
+            <button id="randomRecipeBtn" type="find">Surprise yourself!</button>
+        </div>
+
+        <div id="resultGrid">
+
+            <!--
+            <div class="recipe">
+                <div class="introCard">
+                    <h3 class="recipeTitle">Recipe Title</h3>
+                    <div class="recipeImg">
+                        <img class="recipeImg" src="https://www.themealdb.com/images/media/meals/vrspxv1511722107.jpg" alt="Recipe">
+                    </div>
+                </div>
+            </div>
+        -->
+
+        </div>
+
+        <div class = 'modalContainer hidden' id="recipeModal">
+            <div class="modalContent">
+                <button id="modalCloseBtn" class="modalCloseBtn">+</button>
+                <div id="recipeDetailsContent">
+                   
+                    <!-- DETAILS WILL BE HERE
+                    <h2>Carrot Cake</h2>
+                    <img src="https://www.themealdb.com/images/media/meals/vrspxv1511722107.jpg" alt="carrot cake">
+                    <h3>Category: Desert</h3>
+                    <h3>Category: Desert</h3>
+                    <h3>Category: Desert</h3>
+
+                    <ul>
+                        <li>450 veg oil</li>
+                        <li>450 veg oil</li>
+                        <li>450 veg oil</li>
+                    </ul>
+
+                    <h3>Instructions</h3>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Possimus minus illum quod. Aut autem rem reiciendis atque excepturi commodi quaerat modi ea consequatur eligendi ex, nihil repudiandae error, saepe ab.</p>
+
+                    <h3>Video Recipe</h3>
+                    <div class ='videoWrapper'>
+                        <a 
+                        href="https://open.spotify.com/track/1W7023CuJrWPbD4q2Sipoh?si=127fe6a8ea5249ee"
+                        target="_blank">Watch on Youtube</a>
+                    </div>
+
+                    <div class="sourceWrapper">
+                        <a href="#" target="_blank">View Original Source</a>
+                    </div> -->
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js" defer></script>
+</body>
+</html>
